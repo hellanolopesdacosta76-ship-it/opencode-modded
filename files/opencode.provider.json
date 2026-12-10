@@ -1,0 +1,41 @@
+{
+  "name": "NVIDIA (opencode modded by:Hellanoxz)",
+  "env": [
+    "NVIDIA_API_KEY"
+  ],
+  "package": "@opencode/ai/providers/openai-compatible",
+  "settings": {
+    "baseURL": "https://integrate.api.nvidia.com/v1"
+  },
+  "compatibility": {
+    "maxTokensField": "max_tokens",
+    "streamUsage": false
+  },
+  "models": {
+    "nvidia/nemotron-3-ultra-550b-a55b": {
+      "modelID": "nvidia/nemotron-3-ultra-550b-a55b",
+      "name": "NVIDIA-Nemotron-3-Ultra-550B-A55B-NVFP4",
+      "limit": {
+        "context": 1000000,
+        "output": 32768
+      },
+      "capabilities": {
+        "tools": true,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ],
+        "reasoning": {
+          "supported": true,
+          "effort": [
+            "none",
+            "medium",
+            "high"
+          ]
+        }
+      }
+    }
+  }
+}
